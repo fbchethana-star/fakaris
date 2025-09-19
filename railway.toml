@@ -10,9 +10,9 @@ restartPolicyMaxRetries = 10
 name = "telegram-bot"
 source = "."
 
-[services.variables]
-TELEGRAM_BOT_TOKEN = { $ref = "TELEGRAM_BOT_TOKEN" }
-DATABASE_URL = { $ref = "DATABASE_URL" }
+[services.env]
+TELEGRAM_BOT_TOKEN = "${TELEGRAM_BOT_TOKEN}"
+DATABASE_URL = "${DATABASE_URL}"
 
 [services.volumes]
 # No volumes needed for this stateless bot
